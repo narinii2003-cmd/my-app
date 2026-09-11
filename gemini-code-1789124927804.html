@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>전기 엔지니어 포트폴리오</title>
+    <style>
+        :root {
+            --primary-color: #0056b3;
+            --secondary-color: #f4f7f6;
+            --text-color: #333;
+            --light-text: #666;
+        }
+        body {
+            font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, Roboto, 'Helvetica Neue', sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            background-color: #fff;
+        }
+        header {
+            background-color: var(--primary-color);
+            color: #fff;
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        header p {
+            font-size: 1.2rem;
+            margin-top: 10px;
+            opacity: 0.9;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        section {
+            margin-bottom: 3rem;
+        }
+        h2 {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--secondary-color);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+        .skill-card {
+            background-color: var(--secondary-color);
+            padding: 1.5rem;
+            border-radius: 8px;
+        }
+        .skill-card h3 {
+            margin-top: 0;
+            color: var(--primary-color);
+        }
+        .skill-card ul {
+            padding-left: 1.2rem;
+            margin: 0;
+        }
+        .project-item {
+            margin-bottom: 2rem;
+        }
+        .project-item h3 {
+            margin-bottom: 0.5rem;
+        }
+        .project-meta {
+            font-size: 0.9rem;
+            color: var(--light-text);
+            margin-bottom: 1rem;
+        }
+        .experience-item {
+            display: flex;
+            margin-bottom: 1.5rem;
+        }
+        .experience-date {
+            min-width: 150px;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+        .experience-content h4 {
+            margin: 0 0 0.5rem 0;
+        }
+        .experience-content p {
+            margin: 0;
+            color: var(--light-text);
+        }
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background-color: var(--secondary-color);
+            color: var(--light-text);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>이름(Name)</h1>
+            <p>전력전자 회로 설계 및 전력 계통 해석 엔지니어</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                전력전자 회로 설계와 제어, 그리고 전력 품질 분석에 강점을 가진 전기공학도입니다. 학부 연구생으로서 전력 변환기(Converter) 회로 토폴로지 설계부터 방열 및 노이즈 트러블슈팅, PCB 레이아웃까지 하드웨어 개발의 전 과정을 경험했습니다. 특히 V2G(Vehicle-to-Grid) 기술과 양방향 온보드 차저(OBC) 설계에 깊은 관심을 두고 있으며, 시뮬레이션(PSIM, MATLAB)과 실물 하드웨어 구현 사이의 간극을 줄이는 엔지니어로 성장하고자 합니다.
+            </p>
+        </section>
+
+        <section id="skills">
+            <h2>Core Competencies & Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>Power Electronics</h3>
+                    <ul>
+                        <li>Topology: Flyback, Dual Active Bridge (DAB), Interleaved Totem-Pole PFC, Buck</li>
+                        <li>Hardware Troubleshooting (Thermal management, Leakage Inductance, Voltage Spike mitigation)</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <h3>Software & Simulation</h3>
+                    <ul>
+                        <li>PSIM (Circuit Simulation)</li>
+                        <li>MATLAB (Bode plot, sisotool compensator design)</li>
+                        <li>KiCad (PCB Layout & Gerber Viewer)</li>
+                        <li>Quartus (VHDL Logic Design)</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <h3>Embedded & Control</h3>
+                    <ul>
+                        <li>TI C2000 (DSP28335, PWM Phase-shift control)</li>
+                        <li>TI MSP430 (Assembly & C Programming)</li>
+                        <li>FPGA Digital Logic Design</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Key Projects</h2>
+            
+            <div class="project-item">
+                <h3>V2G 애플리케이션을 위한 양방향 AC-DC 컨버터 설계 (졸업 작품)</h3>
+                <div class="project-meta">PSIM, DSP28335, 제어 루프 설계</div>
+                <ul>
+                    <li>2-Phase Interleaved Totem-Pole PFC 및 Dual Active Bridge (DAB) 토폴로지 적용</li>
+                    <li>전기차 충·방전을 위한 양방향 전력 변환기 시뮬레이션 및 하드웨어 구현</li>
+                    <li>DSP28335를 활용한 디지털 제어기 설계 및 PWM 위상 천이(Phase-shift) 제어 구현</li>
+                </ul>
+            </div>
+
+            <div class="project-item">
+                <h3>75W 플라이백(Flyback) 컨버터 하드웨어 제작 및 최적화</h3>
+                <div class="project-meta">PCB Layout, Magnetic Design, Troubleshooting</div>
+                <ul>
+                    <li>리츠선(Litz wire)을 활용한 변압기 재권선 및 누설 인덕턴스 분석</li>
+                    <li>방열판(Heat sink) 부착 및 PCB 레이아웃 최적화를 통한 다이오드 발열 현상 해결</li>
+                    <li>전압 스파이크 문제 분석 및 스너버 회로 최적화 수행</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="experience">
+            <h2>Experience & Awards</h2>
+            
+            <div class="experience-item">
+                <div class="experience-date">2025</div>
+                <div class="experience-content">
+                    <h4>캠퍼스 특허 유니버시아드 우수상 수상</h4>
+                    <p>솔레노이드 밸브 소음 저감 기술 관련 특허 데이터 세트 분석 및 기술 동향 보고서 작성</p>
+                </div>
+            </div>
+
+            <div class="experience-item">
+                <div class="experience-date">2026.07</div>
+                <div class="experience-content">
+                    <h4>호주 AI 단기 해외 연수 및 프로젝트 발표</h4>
+                    <p>시드니 공과대학(UTS), NEXTDC 데이터 센터 등 방문. 에너지 산업(방치된 유정 등) 문제 해결을 위한 멀티 모달 AI 적용 방안 영어 발표 진행</p>
+                </div>
+            </div>
+
+            <div class="experience-item">
+                <div class="experience-date">학부 기간</div>
+                <div class="experience-content">
+                    <h4>전력전자 연구실 학부 연구생</h4>
+                    <p>대학원 석사 연구원들과 협업하여 회로 트러블슈팅, 열 관리 이슈 해결 및 MATLAB을 활용한 주파수 응답 분석(Bode plot) 수행</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>
+                <strong>Email:</strong> your.email@example.com<br>
+                <strong>GitHub / LinkedIn:</strong> <a href="#">링크 추가</a>
+            </p>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Name. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
